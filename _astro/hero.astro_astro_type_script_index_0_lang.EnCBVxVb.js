@@ -1,0 +1,1 @@
+import{t as e}from"./base-html-component.DpaWrR9v.js";import{n as t}from"./store.T09MbP92.js";var n=class extends e{connectedCallback(){let e=this.querySelector(`#progress-element`);e&&t.subscribe(t=>{e.setAttribute(`progress`,t.toString())})}};customElements.define(`hero-wrapper`,n);

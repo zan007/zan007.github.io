@@ -1,0 +1,1 @@
+var e=class extends HTMLElement{};export{e as t};
